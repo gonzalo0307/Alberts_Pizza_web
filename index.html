@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alberts Pizza Artesanal</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/estilosV1.css">
+</head>
+<body>
+
+    <nav class="NavbarPrincipal">
+        <div class="MarcaNegocio">
+            <span class="TextoLogo">ALBERTS</span>
+            <span class="SubtituloLogo">PIZZA ARTESANAL</span> 
+        </div>
+        
+        <div class="AccionesNavegacion">
+            <div class="BotonCarrito" onclick="AlternarCarrito()">
+                <span class="material-icons">shopping_cart</span>
+                <span id="ContadorCarrito">0</span>
+            </div>
+        </div>
+    </nav>
+
+    <header class="SeccionHero">
+        <div class="ContenidoHero">
+            <h1>La Excelencia toma tiempo</h1>
+            <p>Pizzas Artesanales bajo reserva anticipada.</p>
+            <a href="#SeccionCarta" class="BotonPrimario">RESERVAR AHORA</a>
+        </div>
+    </header>
+
+    <section id="SeccionCarta" class="SeccionMenu">
+        <h2 class="TituloSeccion">Nuestra Carta</h2>
+        <div class="GridProductos">
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?q=80&w=800" alt="Pepperoni">
+                <div class="InfoProducto">
+                    <h3>Pepperoni Premium</h3>
+                    <p>Mozzarella, salsa de la casa, pepperoni.</p>
+                    <span class="PrecioBase">Desde S/ 25.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Pepperoni')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800" alt="Hawaiana">
+                <div class="InfoProducto">
+                    <h3>Hawaiana Real</h3>
+                    <p>Jamon ingles, piña golden, extra queso.</p>
+                    <span class="PrecioBase">Desde S/ 28.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Hawaiana')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?q=80&w=800" alt="Margarita">
+                <div class="InfoProducto">
+                    <h3>Margarita DOC</h3>
+                    <p>Tomate, albahaca fresca, aceite de oliva.</p>
+                    <span class="PrecioBase">Desde S/ 24.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Margarita')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?q=80&w=800" alt="BBQ">
+                <div class="InfoProducto">
+                    <h3>Pollo BBQ</h3>
+                    <p>Pollo ahumado, tocino, salsa BBQ.</p>
+                    <span class="PrecioBase">Desde S/ 30.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Bbq')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?q=80&w=800" alt="Carnivora">
+                <div class="InfoProducto">
+                    <h3>Carnivora Total</h3>
+                    <p>Carne, chorizo, pepperoni, jamon, tocino.</p>
+                    <span class="PrecioBase">Desde S/ 35.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Carnivora')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1511688878353-3a2f5be94cd7?q=80&w=800" alt="Vegetariana">
+                <div class="InfoProducto">
+                    <h3>Huerto Fresco</h3>
+                    <p>Pimientos, champiñones, cebolla, aceitunas.</p>
+                    <span class="PrecioBase">Desde S/ 26.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Vegetariana')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?q=80&w=800" alt="Quesos">
+                <div class="InfoProducto">
+                    <h3>Cuatro Quesos</h3>
+                    <p>Mozzarella, parmesano, gorgonzola, edam.</p>
+                    <span class="PrecioBase">Desde S/ 32.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Quesos')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?q=80&w=800" alt="Americana">
+                <div class="InfoProducto">
+                    <h3>Americana</h3>
+                    <p>Doble jamon ingles y extra queso.</p>
+                    <span class="PrecioBase">Desde S/ 24.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Americana')">AGREGAR +</button>
+                </div>
+            </article>
+
+            <article class="TarjetaProducto">
+                <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?q=80&w=800" alt="Picante">
+                <div class="InfoProducto">
+                    <h3>Hot Spicy</h3>
+                    <p>Chorizo picante, jalapeños, pimiento rojo.</p>
+                    <span class="PrecioBase">Desde S/ 29.00</span>
+                    <button class="BotonAgregarTarjeta" onclick="AbrirModal('Picante')">AGREGAR +</button>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <div id="ModalProducto" class="ModalOverlay">
+        <div class="ModalContenido">
+            <span class="CerrarModal" onclick="CerrarModal()">&times;</span>
+            
+            <div class="CuerpoModal">
+                <div class="ModalColumnaImagen">
+                    <img id="ImagenModal" src="" alt="Pizza Detalle">
+                </div>
+
+                <div class="ModalColumnaInfo">
+                    <h2 id="TituloModal" class="TituloDetalle">Nombre Pizza</h2>
+                    <p id="DescripcionModal" class="DescripcionDetalle">Descripcion</p>
+
+                    <form id="FormularioPersonalizacion">
+                        <div class="SeccionOpcion">
+                            <div class="EncabezadoOpcion">
+                                <h3>1. Elige el tamaño</h3>
+                                <span class="EtiquetaObligatorio">Obligatorio</span>
+                            </div>
+                            
+                            <label class="OpcionRadio">
+                                <div class="GrupoRadio">
+                                    <input type="radio" name="Tamano" value="Mediana" data-precio="0" checked>
+                                    <span class="CirculoRadio"></span>
+                                    <div class="TextoOpcion">
+                                        <strong>Mediana</strong> (6 porciones)
+                                    </div>
+                                </div>
+                            </label>
+
+                            <label class="OpcionRadio">
+                                <div class="GrupoRadio">
+                                    <input type="radio" name="Tamano" value="Familiar" data-precio="6">
+                                    <span class="CirculoRadio"></span>
+                                    <div class="TextoOpcion">
+                                        <strong>Familiar</strong> (8 porciones)
+                                    </div>
+                                </div>
+                                <span class="PrecioOpcion">+ S/ 6.00</span>
+                            </label>
+
+                            <label class="OpcionRadio">
+                                <div class="GrupoRadio">
+                                    <input type="radio" name="Tamano" value="Super Familiar" data-precio="10">
+                                    <span class="CirculoRadio"></span>
+                                    <div class="TextoOpcion">
+                                        <strong>Super Familiar</strong> (12 porciones)
+                                    </div>
+                                </div>
+                                <span class="PrecioOpcion">+ S/ 10.00</span>
+                            </label>
+                        </div>
+
+                        <div class="SeccionOpcion">
+                            <div class="EncabezadoOpcion">
+                                <h3>2. Elige el tipo de masa</h3>
+                                <span class="EtiquetaObligatorio">Obligatorio</span>
+                            </div>
+                            <select id="SelectMasa" class="SelectorEstilo">
+                                <option value="Fina">Fina y Crujiente</option>
+                                <option value="Tradicional">Tradicional Artesanal</option>
+                                <option value="Queso">Borde con Queso (+S/ 6.00)</option>
+                            </select>
+                        </div>
+
+                        <div class="SeccionOpcion">
+                            <div class="EncabezadoOpcion">
+                                <h3>3. Bebida de Regalo Personal</h3>
+                                <span class="EtiquetaObligatorio">Obligatorio</span>
+                            </div>
+                            <div class="GridExtras">
+                                <label class="OpcionRadio">
+                                    <div class="GrupoRadio">
+                                        <input type="radio" name="BebidaRegalo" value="Inka Kola 500ml" data-precio="0" checked>
+                                        <span class="CirculoRadio"></span>
+                                        <div class="TextoOpcion">Inka Kola 500ml</div>
+                                    </div>
+                                    <span class="PrecioOpcion">GRATIS</span>
+                                </label>
+                                <label class="OpcionRadio">
+                                    <div class="GrupoRadio">
+                                        <input type="radio" name="BebidaRegalo" value="Coca Cola 500ml" data-precio="0">
+                                        <span class="CirculoRadio"></span>
+                                        <div class="TextoOpcion">Coca Cola 500ml</div>
+                                    </div>
+                                    <span class="PrecioOpcion">GRATIS</span>
+                                </label>
+                                <label class="OpcionRadio">
+                                    <div class="GrupoRadio">
+                                        <input type="radio" name="BebidaRegalo" value="Fanta 500ml" data-precio="0">
+                                        <span class="CirculoRadio"></span>
+                                        <div class="TextoOpcion">Fanta 500ml</div>
+                                    </div>
+                                    <span class="PrecioOpcion">GRATIS</span>
+                                </label>
+                                <label class="OpcionRadio">
+                                    <div class="GrupoRadio">
+                                        <input type="radio" name="BebidaRegalo" value="Sprite 500ml" data-precio="0">
+                                        <span class="CirculoRadio"></span>
+                                        <div class="TextoOpcion">Sprite 500ml</div>
+                                    </div>
+                                    <span class="PrecioOpcion">GRATIS</span>
+                                </label>
+                                <label class="OpcionRadio">
+                                    <div class="GrupoRadio">
+                                        <input type="radio" name="BebidaRegalo" value="Agua 500ml" data-precio="0">
+                                        <span class="CirculoRadio"></span>
+                                        <div class="TextoOpcion">Agua 500ml</div>
+                                    </div>
+                                    <span class="PrecioOpcion">GRATIS</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="SeccionOpcion">
+                            <div class="EncabezadoOpcion">
+                                <h3>4. Ingredientes Extra</h3>
+                                <span class="EtiquetaOpcional">Opcional</span>
+                            </div>
+                            <div class="GridExtras">
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Queso" data-precio="2.5"> Queso (+2.50)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Peperoni" data-precio="2.5"> Peperoni (+2.50)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Jamon" data-precio="2.5"> Jamon (+2.50)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Tocino" data-precio="2.5"> Tocino (+2.50)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Carne" data-precio="2.5"> Carne (+2.50)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Piña" data-precio="2.5"> Piña (+2.50)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Extra Champiñon" data-precio="2.5"> Champiñon (+2.50)</label>
+                            </div>
+                        </div>
+
+                        <div class="SeccionOpcion">
+                            <div class="EncabezadoOpcion">
+                                <h3>5. Bebidas y Extras</h3>
+                                <span class="EtiquetaOpcional">Opcional</span>
+                            </div>
+                            
+                            <label class="OpcionCheckbox">
+                                <input type="checkbox" value="Pan al Ajo" data-precio="6"> 
+                                <strong>Pan al Ajo Especial (+ S/ 6.00)</strong>
+                            </label>
+                            
+                            <label class="OpcionCheckbox">
+                                <input type="checkbox" value="Rollitos Canela" data-precio="5.90"> 
+                                <strong>Rollitos de Canela x4 (+ S/ 5.90)</strong>
+                            </label>
+
+                            <label class="OpcionCheckbox">
+                                <input type="checkbox" value="Crazy Pops" data-precio="9.90"> 
+                                <strong>Crazy Pops x5 (+ S/ 9.90)</strong>
+                            </label>
+
+                            <h4 style="margin: 10px 0; font-size: 14px; color: #666;">Bebidas Personales Extra (S/ 2.90):</h4>
+                            <div class="GridExtras">
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Inka Kola 500ml (Extra)" data-precio="2.90"> Inka Kola</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Coca Cola 500ml (Extra)" data-precio="2.90"> Coca Cola</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Fanta 500ml (Extra)" data-precio="2.90"> Fanta</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Sprite 500ml (Extra)" data-precio="2.90"> Sprite</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Agua 500ml (Extra)" data-precio="2.90"> Agua</label>
+                            </div>
+
+                            <h4 style="margin: 10px 0; font-size: 14px; color: #666;">Gaseosas Grandes (S/ 8.00):</h4>
+                            <div class="GridExtras">
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Inka Kola 1.5L" data-precio="8.00"> Inka Kola 1.5L</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Coca Cola 1.5L" data-precio="8.00"> Coca Cola 1.5L</label>
+                            </div>
+
+                            <h4 style="margin: 10px 0; font-size: 14px; color: #666;">Agua Cielo Grande:</h4>
+                            <div class="GridExtras">
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Agua 1L" data-precio="4.00"> 1 Litro (S/ 4.00)</label>
+                                <label class="OpcionCheckbox"><input type="checkbox" value="Agua 2.5L" data-precio="6.50"> 2.5 Litros (S/ 6.50)</label>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+
+            <div class="PiePaginaModal">
+                <div class="PieIzquierda">
+                    <span class="EtiquetaTotal">Total:</span>
+                    <strong id="PrecioTotalModal" class="PrecioGrande">S/ 0.00</strong>
+                </div>
+                
+                <div class="PieDerecha">
+                    <div class="CajaCantidad">
+                        <button onclick="CambiarCantidad(-1)">-</button>
+                        <span id="CantidadNumero">1</span>
+                        <button onclick="CambiarCantidad(1)">+</button>
+                    </div>
+                    <button class="BotonAgregarPedido" onclick="AgregarAlCarrito()">AGREGAR PEDIDO</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="BarraLateral" class="BarraLateral">
+        <div class="EncabezadoBarraLateral">
+            <h3>Mi Pedido</h3>
+            <button onclick="AlternarCarrito()">&times;</button>
+        </div>
+        <div id="ListaItems" class="ContenidoBarraLateral">
+            <p class="CarritoVacio">Aun no has agregado nada.</p>
+        </div>
+        <div class="PieBarraLateral">
+            <div class="ResumenPago">
+                <span>Total:</span>
+                <strong id="CarritoTotal">S/ 0.00</strong>
+            </div>
+            <button onclick="IrAlCheckout()" class="BotonCheckout">CONFIRMAR PEDIDO</button>
+        </div>
+    </div>
+
+    <div id="SeccionCheckout" class="ModalOverlay" style="z-index: 2000;">
+        <div class="ModalContenido CajaCheckout">
+            <span class="CerrarModal" onclick="CerrarCheckout()">&times;</span>
+            <h2 style="color: var(--ColorPrimario);">Programar Entrega Gourmet</h2>
+            <p class="AvisoGourmet">Solo reservas. No atendemos Domingos.</p>
+
+            <form id="FormularioFinal">
+                <input type="text" placeholder="Nombre completo" required class="EntradaCheckout">
+                
+                <input type="number" id="DniCliente" placeholder="DNI (8 Digitos)" required class="EntradaCheckout">
+                
+                <input type="email" placeholder="Correo Electronico" required class="EntradaCheckout">
+
+                <input type="number" placeholder="Telefono" required class="EntradaCheckout">
+                
+                <input type="text" placeholder="Direccion exacta" required class="EntradaCheckout">
+
+                <div class="ContenedorFechaHora">
+                    <div style="flex:1;">
+                        <label style="font-size: 12px; font-weight: bold;">Fecha (Lun-Sab):</label>
+                        <input type="date" id="FechaEntrega" required class="EntradaCheckout">
+                    </div>
+                    
+                    <div style="flex:1;">
+                        <label style="font-size: 12px; font-weight: bold;">Rango de Hora:</label>
+                        <select id="HoraEntrega" class="EntradaCheckout">
+                        </select>
+                    </div>
+                </div>
+
+                <div class="ContenedorTerminos">
+                    <input type="checkbox" id="CheckTerminos" required>
+                    <label for="CheckTerminos">
+                        He leido y acepto los 
+                        <a href="#" onclick="AbrirTerminos(event)">Terminos y Condiciones</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="BotonConfirmar">FINALIZAR Y ENVIAR PEDIDO</button>
+            </form> 
+        </div>
+    </div>
+
+    <div id="ModalTerminos" class="ModalOverlay" style="z-index: 3000;">
+        <div class="ModalContenido" style="max-width: 600px; height: auto; padding: 20px;">
+            <span class="CerrarModal" onclick="CerrarTerminos()">&times;</span>
+            <h2>Terminos y Condiciones</h2>
+            <div class="ContenidoTerminos" style="overflow-y: auto; max-height: 400px; padding: 10px; text-align: justify; font-size: 14px;">
+                <p><strong>1. POLITICA DE RESERVAS</strong></p>
+                <p>Todos los pedidos deben realizarse con un minimo de 24 horas de anticipacion. ALBERTS PIZZA ARTESANAL se reserva el derecho de cancelar pedidos que no cumplan con este requisito.</p>
+                <br>
+                <p><strong>2. ZONAS DE REPARTO</strong></p>
+                <p>La cobertura de entrega esta limitada a las zonas establecidas por la empresa. Si su direccion se encuentra fuera del rango, nos comunicaremos con usted para coordinar un punto de encuentro o cancelacion.</p>
+                <br>
+                <p><strong>3. POLITICA DE PAGOS</strong></p>
+                <p>El pago se coordina directamente via WhatsApp una vez enviado el formulario. Se aceptan transferencias, Yape, Plin y efectivo contra entrega previa confirmacion.</p>
+                <br>
+                <p><strong>4. CAMBIOS Y CANCELACIONES</strong></p>
+                <p>Puede cancelar o modificar su pedido sin costo hasta 4 horas antes de la hora programada. Pasado ese tiempo, no se aceptan devoluciones.</p>
+                <br>
+                <p><strong>5. PROTECCION DE DATOS</strong></p>
+                <p>Sus datos personales (DNI, Telefono, Direccion) seran utilizados unicamente para la gestion del pedido y entrega. No compartimos informacion con terceros.</p>
+            </div>
+            <div style="text-align: center; margin-top: 20px;">
+                <button class="BotonPrimario" onclick="CerrarTerminos()">ENTENDIDO</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="PiePagina">
+        <div class="ContenidoPiePagina">
+            <p>&copy; 2026 ALBERTS PIZZA ARTESANAL. Todos los derechos reservados.</p>
+            <p style="font-size: 12px; margin-top: 5px;">Calidad y sabor en cada rebanada.</p>
+        </div>
+    </footer>
+
+    <script src="JS/estilosV1.js"></script>
+</body>
+</html>
