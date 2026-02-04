@@ -5,7 +5,7 @@ Aplicación web moderna desarrollada para la gestión y reserva de pedidos de un
 
 *Tecnologías Utilizadas
 
-* Frontend: HTML5 Semántico, CSS3 (Variables, Flexbox, Grid), JavaScript (Vanilla ES6+).
+* Frontend: HTML5, CSS3, JavaScript.
 * Backend: Google Apps Script.
 * Base de Datos: Google Sheets (Excel en la nube).
-* Iconos: Google Material Icons.
+* Iconos: Google material icons.
